@@ -60,6 +60,10 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
     // DataStore
     implementation(libs.androidx.datastore.preferences)
+    // Gson (para cachear perfil en DataStore)
+    implementation(libs.gson)
+    // Coil para carga de imágenes
+    implementation(libs.coil)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
