@@ -10,6 +10,7 @@ import androidx.lifecycle.lifecycleScope
 import com.aekma.fincoapp.R
 import com.aekma.fincoapp.auth.LoginActivity
 import com.aekma.fincoapp.data.storage.TokenStore
+import com.aekma.fincoapp.profile.ProfileActivity
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.launch
 
@@ -42,6 +43,10 @@ class MainActivity : AppCompatActivity() {
                 })
                 finish()
             }
+        }
+
+        findViewById<com.google.android.material.button.MaterialButton>(R.id.btnProfile).setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
         }
     }
 }
