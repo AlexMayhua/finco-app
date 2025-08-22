@@ -6,4 +6,6 @@
     <string name="password">Contraseña</string>
     <string name="confirm_password">Confirmar contraseña</string>
     <string name="name">Nombre</string>
+    <string name="profile">Perfil</string>
+    <string name="logout">Cerrar sesión</string>
 </resources>
