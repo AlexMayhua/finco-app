@@ -54,7 +54,9 @@ class LoginActivity : AppCompatActivity() {
                     val body = resp.body()
                     val token = body?.data?.token
                     if (body?.success == true && !token.isNullOrBlank()) {
-                        TokenStore(this@LoginActivity).saveToken(token)
+                        val store = TokenStore(this@LoginActivity)
+                        store.saveToken(token)
+                        body.data?.user?.profile?.let { store.saveProfile(it) }
                         Toast.makeText(this@LoginActivity, "Inicio de sesión correcto", Toast.LENGTH_SHORT).show()
                         startActivity(Intent(this@LoginActivity, MainActivity::class.java).apply {
                             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
