@@ -22,6 +22,7 @@ data class UserSummary(
     val id: Int? = null,
     val name: String? = null,
     val email: String? = null,
+    val profile: Profile? = null,
 )
 
 data class RegisterRequest(
